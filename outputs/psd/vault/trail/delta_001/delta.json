@@ -1,0 +1,86 @@
+{
+  "version_label": "wall_0 -> wall_1",
+  "delta_name": "delta_001",
+  "summary": {
+    "layers_before": 12,
+    "layers_after": 9,
+    "layers_unchanged": 9,
+    "layers_modified": 0,
+    "layers_added": 0,
+    "layers_removed": 3,
+    "bytes_unchanged": 10603820,
+    "bytes_modified_old": 0,
+    "bytes_modified_new": 0,
+    "bytes_added": 0,
+    "bytes_removed": 2651460,
+    "delta_bytes": 2651460,
+    "raw_total": 13255280,
+    "savings_pct": 79.99695215793253
+  },
+  "stored_layers": [
+    {
+      "action": "removed",
+      "layer": {
+        "name": "Graphicsfamily 1",
+        "index": 4,
+        "width": 535,
+        "height": 413,
+        "offset_x": 408,
+        "offset_y": 243,
+        "opacity": 255,
+        "blend_mode": "BlendMode.NORMAL",
+        "visible": true,
+        "is_group": false,
+        "pixel_hash": "50d5ef41b38b850035f6903879fb09b27a28c17cc6833f332483094fa88f68ca",
+        "pixel_size": 883820,
+        "identity_hash": "c217ff051326f9f2bf2abacd67d58c41041e347e57c5e6c09be1852b151292cc"
+      },
+      "file": "004_Graphicsfamily_1.zst",
+      "compressed_size": 96
+    },
+    {
+      "action": "removed",
+      "layer": {
+        "name": "Graphicsfamily 1 copy",
+        "index": 5,
+        "width": 535,
+        "height": 413,
+        "offset_x": 408,
+        "offset_y": 243,
+        "opacity": 255,
+        "blend_mode": "BlendMode.NORMAL",
+        "visible": true,
+        "is_group": false,
+        "pixel_hash": "50d5ef41b38b850035f6903879fb09b27a28c17cc6833f332483094fa88f68ca",
+        "pixel_size": 883820,
+        "identity_hash": "9fd18341995e535b7d0da669abf65364884eda89e7510c2c1be71f68d096ca4b"
+      },
+      "file": "005_Graphicsfamily_1_copy.zst",
+      "compressed_size": 96
+    },
+    {
+      "action": "removed",
+      "layer": {
+        "name": "Graphicsfamily 1 copy 2",
+        "index": 6,
+        "width": 535,
+        "height": 413,
+        "offset_x": 408,
+        "offset_y": 243,
+        "opacity": 255,
+        "blend_mode": "BlendMode.NORMAL",
+        "visible": true,
+        "is_group": false,
+        "pixel_hash": "50d5ef41b38b850035f6903879fb09b27a28c17cc6833f332483094fa88f68ca",
+        "pixel_size": 883820,
+        "identity_hash": "9e8ccf59438c1b8cd8a233ca31774795a2985c60dd5e451519deb644084e8141"
+      },
+      "file": "006_Graphicsfamily_1_copy_2.zst",
+      "compressed_size": 96
+    }
+  ],
+  "storage": {
+    "total_raw_bytes": 2651460,
+    "total_compressed_bytes": 288
+  }
+}

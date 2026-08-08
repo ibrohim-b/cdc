@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "psd_before": {
+      "path": "../data/psd/wall_0.psd",
+      "doc_meta": {
+        "width": 1350,
+        "height": 900,
+        "color_mode": "3",
+        "channels": 3,
+        "depth": 8,
+        "version": 1,
+        "layer_count": 12
+      }
+    },
+    "psd_after": {
+      "path": "../data/psd/wall_1.psd",
+      "doc_meta": {
+        "width": 1350,
+        "height": 900,
+        "color_mode": "3",
+        "channels": 3,
+        "depth": 8,
+        "version": 1,
+        "layer_count": 9
+      }
+    }
+  },
+  "delta_summary": {
+    "layers_before": 12,
+    "layers_after": 9,
+    "layers_unchanged": 9,
+    "layers_modified": 0,
+    "layers_added": 0,
+    "layers_removed": 3,
+    "bytes_unchanged": 10603820,
+    "bytes_modified_old": 0,
+    "bytes_modified_new": 0,
+    "bytes_added": 0,
+    "bytes_removed": 2651460,
+    "delta_bytes": 2651460,
+    "raw_total": 13255280,
+    "savings_pct": 79.99695215793253
+  },
+  "vault_stats": {
+    "head_bytes": 1147233,
+    "trail_bytes": 288,
+    "manifest_bytes": 4929,
+    "total_bytes": 1152450
+  },
+  "head_storage": {
+    "total_raw_bytes": 10603820,
+    "total_compressed_bytes": 1147233,
+    "compression_ratio": 9.242952390665192
+  },
+  "delta_storage": {
+    "total_raw_bytes": 2651460,
+    "total_compressed_bytes": 288
+  },
+  "performance": {
+    "Extract Layers: BEFORE": {
+      "elapsed_sec": 0.5305645839835051,
+      "peak_mb": 127.83819580078125
+    },
+    "Extract Layers: AFTER": {
+      "elapsed_sec": 0.2960411660023965,
+      "peak_mb": 127.25028896331787
+    },
+    "Layer Delta Diff": {
+      "elapsed_sec": 0.0004858330066781491,
+      "peak_mb": 0.005587577819824219
+    },
+    "Save HEAD (full current state)": {
+      "elapsed_sec": 0.02860037502250634,
+      "peak_mb": 9.308890342712402
+    },
+    "Save Delta (trail)": {
+      "elapsed_sec": 0.0023974159848876297,
+      "peak_mb": 1.6947317123413086
+    }
+  }
+}

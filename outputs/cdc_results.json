@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "file_before": {
+      "path": "../data/png/mountains_0.png",
+      "name": "mountains_0.png",
+      "size_bytes": 7105219,
+      "size_readable": "6.78 MB",
+      "format": ".png"
+    },
+    "file_after": {
+      "path": "../data/png/mountains_1.png",
+      "name": "mountains_1.png",
+      "size_bytes": 7964559,
+      "size_readable": "7.60 MB",
+      "format": ".png"
+    },
+    "params_before": {
+      "min_kb": 4,
+      "avg_kb": 16,
+      "max_kb": 64
+    },
+    "params_after": {
+      "min_kb": 4,
+      "avg_kb": 16,
+      "max_kb": 64
+    }
+  },
+  "delta_summary": {
+    "file_before": "mountains_0.png",
+    "file_after": "mountains_1.png",
+    "chunks_before": 590,
+    "chunks_after": 585,
+    "chunks_shared": 543,
+    "chunks_new": 42,
+    "chunks_removed": 47,
+    "bytes_before": 11309786,
+    "bytes_after": 11309786,
+    "bytes_shared": 10347978,
+    "bytes_new": 961808,
+    "bytes_delta": 961808,
+    "bytes_saved": 10347978,
+    "savings_pct": 45.747894787752834
+  },
+  "performance_metrics": {
+    "CDC: FILE_BEFORE": {
+      "elapsed_sec": 0.5924077090003266,
+      "peak_mb": 32.36423587799072,
+      "throughput_mbs": 11.438178082078206,
+      "traced": true
+    },
+    "CDC: FILE_AFTER": {
+      "elapsed_sec": 0.11239958300029684,
+      "peak_mb": 32.3609619140625,
+      "throughput_mbs": 67.57672187967269,
+      "traced": true
+    }
+  }
+}

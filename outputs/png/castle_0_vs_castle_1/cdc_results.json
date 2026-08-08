@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "file_before": {
+      "path": "../data/png/castle_0.png",
+      "name": "castle_0.png",
+      "size_bytes": 1298570543,
+      "size_readable": "1.21 GB",
+      "format": ".png"
+    },
+    "file_after": {
+      "path": "../data/png/castle_1.png",
+      "name": "castle_1.png",
+      "size_bytes": 1773206612,
+      "size_readable": "1.65 GB",
+      "format": ".png"
+    },
+    "params_before": {
+      "min_kb": 512,
+      "avg_kb": 2048,
+      "max_kb": 8192
+    },
+    "params_after": {
+      "min_kb": 512,
+      "avg_kb": 2048,
+      "max_kb": 8192
+    }
+  },
+  "delta_summary": {
+    "file_before": "castle_0.png",
+    "file_after": "castle_1.png",
+    "chunks_before": 1532,
+    "chunks_after": 1531,
+    "chunks_shared": 1122,
+    "chunks_new": 409,
+    "chunks_removed": 410,
+    "bytes_before": 4085760028,
+    "bytes_after": 4085760028,
+    "bytes_shared": 3027511661,
+    "bytes_new": 1058248367,
+    "bytes_delta": 1058248367,
+    "bytes_saved": 3027511661,
+    "savings_pct": 37.04955308501051
+  },
+  "performance_metrics": {
+    "CDC: FILE_BEFORE": {
+      "elapsed_sec": 44.198631833000036,
+      "peak_mb": 11689.473490715027,
+      "throughput_mbs": 28.01926945567082,
+      "traced": true
+    },
+    "CDC: FILE_AFTER": {
+      "elapsed_sec": 43.909571958000015,
+      "peak_mb": 11689.467559814453,
+      "throughput_mbs": 38.512368218111106,
+      "traced": true
+    }
+  }
+}
